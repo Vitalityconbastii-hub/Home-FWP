@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es-CL" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FWP Distribuidor Autorizado | Bienestar y Salud</title>
+    <meta name="description" content="Distribuidor autorizado FWP. Descubre nuestros productos premium: RENÖVA+, 24BURN, E-BOOST y LIV. Mejora tu salud y bienestar hoy.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            dark: '#111827',
+                            renova: '#8b5cf6', // Morado
+                            burn: '#ef4444',   // Rojo
+                            eboost: '#f97316', // Naranja
+                            liv: '#22c55e'     // Verde
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom styles for specific gradient texts or subtle animations */
+        .text-gradient {
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-gray-50 flex flex-col min-h-screen">
+
+    <!-- Navegación Superior -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-extrabold tracking-tighter text-brand-dark">
+                        FWP<span class="text-blue-600">.</span><span class="text-sm font-normal text-gray-500 ml-2 hidden sm:inline-block">Distribuidor Autorizado</span>
+                    </a>
+                </div>
+
+                <!-- Menú Desktop -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#inicio" class="text-gray-600 hover:text-brand-dark font-medium transition-colors">Inicio</a>
+                    <a href="#productos" class="text-gray-600 hover:text-brand-dark font-medium transition-colors">Productos</a>
+                    <a href="#sobre-nosotros" class="text-gray-600 hover:text-brand-dark font-medium transition-colors">Sobre Nosotros</a>
+                    <a href="#contacto" class="text-gray-600 hover:text-brand-dark font-medium transition-colors">Contacto</a>
+                    <a href="#productos" class="bg-brand-dark text-white px-6 py-2 rounded-full font-semibold hover:bg-gray-800 transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">Comprar Ahora</a>
+                </div>
+
+                <!-- Botón Menú Móvil -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-brand-dark focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Móvil Desplegable -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg">
+            <div class="px-4 pt-2 pb-6 space-y-1">
+                <a href="#inicio" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-dark hover:bg-gray-50 rounded-md">Inicio</a>
+                <a href="#productos" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-dark hover:bg-gray-50 rounded-md">Productos</a>
+                <a href="#sobre-nosotros" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-dark hover:bg-gray-50 rounded-md">Sobre Nosotros</a>
+                <a href="#contacto" class="block px-3 py-3 text-base font-medium text-gray-700 hover:text-brand-dark hover:bg-gray-50 rounded-md">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero (Inicio) -->
+    <section id="inicio" class="hero-bg pt-32 pb-20 lg:pt-40 lg:pb-28 px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-blue-100 text-blue-800 text-sm font-semibold mb-6 tracking-wide uppercase">Nutrición Inteligente</span>
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-brand-dark leading-tight mb-6">
+                Eleva tu Potencial con <br class="hidden md:block" />
+                <span class="bg-gradient-to-r from-blue-600 to-purple-600 text-gradient">Fórmulas de Clase Mundial</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed">
+                Descubre nuestra línea premium de suplementos diseñados para revitalizar tu cuerpo, activar tu metabolismo y mejorar tu enfoque diario.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-6">
+                <a href="#productos" class="w-full sm:w-auto px-8 py-4 bg-brand-dark text-white rounded-full font-bold text-lg hover:bg-gray-800 transition-all shadow-xl hover:shadow-2xl transform hover:-translate-y-1">
+                    Explorar Productos
+                </a>
+                <a href="#contacto" class="w-full sm:w-auto px-8 py-4 bg-white text-brand-dark border border-gray-200 rounded-full font-bold text-lg hover:bg-gray-50 transition-all shadow-sm">
+                    Asesoría Gratuita
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Productos Principal -->
+    <section id="productos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-extrabold text-brand-dark mb-4">Nuestra Línea de Productos</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto rounded-full mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Soluciones específicas creadas por doctores con ingredientes de primera calidad para resultados reales.</p>
+            </div>
+
+            <!-- Grid de 4 Productos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                
+                <!-- Producto 1: RENÖVA+ -->
+                <div class="bg-white rounded-3xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 hover:shadow-[0_8px_30px_rgb(139,92,246,0.15)] transition-all duration-300 flex flex-col group relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-brand-renova text-white text-xs font-bold px-3 py-1 rounded-bl-xl z-10">Más Vendido</div>
+                    <div class="h-56 w-full mb-6 flex items-center justify-center bg-gray-50 rounded-2xl p-4 overflow-hidden">
+                        <!-- Usando la imagen proporcionada -->
+                        <img src="Renova+Mockup.jpeg" alt="RENÖVA+ Colágeno Premium" class="h-full object-contain group-hover:scale-105 transition-transform duration-500 mix-blend-multiply" onerror="this.src='[Imagen de Producto RENÖVA+]'">
+                    </div>
+                    <div class="flex-col flex flex-grow">
+                        <h3 class="text-2xl font-black text-brand-dark mb-2">RENÖVA+</h3>
+                        <p class="text-brand-renova font-semibold text-sm mb-3 uppercase tracking-wider">Tu Dosis Diaria de Juventud</p>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Colágeno Hidrolizado premium con Resveratrol, Q10, Magnesio y Zinc. Beneficia tu piel, uñas y cabello.</p>
+                        <a href="#" class="w-full block text-center bg-brand-renova text-white font-bold py-3 px-4 rounded-xl hover:bg-purple-700 transition-colors shadow-md shadow-purple-200">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 2: 24BURN -->
+                <div class="bg-white rounded-3xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 hover:shadow-[0_8px_30px_rgb(239,68,68,0.15)] transition-all duration-300 flex flex-col group">
+                    <div class="h-56 w-full mb-6 flex items-center justify-center bg-gray-50 rounded-2xl p-4 overflow-hidden">
+                        <!-- Usando la imagen proporcionada -->
+                        <img src="24BURN MOCKUP CHILE.png" alt="24BURN Reduce y Activa" class="h-full object-contain group-hover:scale-105 transition-transform duration-500 drop-shadow-xl" onerror="this.src='[Imagen de Producto 24BURN]'">
+                    </div>
+                    <div class="flex-col flex flex-grow">
+                        <h3 class="text-2xl font-black text-brand-dark mb-2">24BURN</h3>
+                        <p class="text-brand-burn font-semibold text-sm mb-3 uppercase tracking-wider">Reduce y Activa</p>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Acelera tu metabolismo con Té Verde, Panax Ginseng y L-Carnitina. Procesa calorías eficientemente.</p>
+                        <a href="#" class="w-full block text-center bg-brand-burn text-white font-bold py-3 px-4 rounded-xl hover:bg-red-600 transition-colors shadow-md shadow-red-200">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 3: E-BOOST -->
+                <div class="bg-white rounded-3xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 hover:shadow-[0_8px_30px_rgb(249,115,22,0.15)] transition-all duration-300 flex flex-col group">
+                    <div class="h-56 w-full mb-6 flex items-center justify-center bg-gray-50 rounded-2xl p-4 overflow-hidden relative">
+                        <!-- Imagen no proporcionada directamente, usando placeholder estructurado -->
+                        <div class="absolute inset-0 bg-gradient-to-br from-orange-100 to-yellow-50 opacity-50"></div>
+                        <img src="[Imagen de Doypack E-Boost]" alt="E-BOOST Energía" class="h-full object-contain group-hover:scale-105 transition-transform duration-500 relative z-10 drop-shadow-xl" onerror="this.outerHTML='<div class=\'relative z-10 w-32 h-40 bg-gradient-to-b from-orange-400 to-orange-600 rounded-lg shadow-lg flex items-center justify-center border-4 border-white transform group-hover:scale-105 transition-transform duration-500\'><span class=\'text-white font-black text-xl rotate-[-10deg]\'>E-BOOST</span></div>'">
+                    </div>
+                    <div class="flex-col flex flex-grow">
+                        <h3 class="text-2xl font-black text-brand-dark mb-2">E-BOOST</h3>
+                        <p class="text-brand-eboost font-semibold text-sm mb-3 uppercase tracking-wider">Potencia, Enfoque y Energía</p>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Blend de aminoácidos BCAA, Guaraná y Yerba Mate para eliminar la fatiga y aumentar la concentración.</p>
+                        <a href="#" class="w-full block text-center bg-brand-eboost text-white font-bold py-3 px-4 rounded-xl hover:bg-orange-600 transition-colors shadow-md shadow-orange-200">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Producto 4: LIV -->
+                <div class="bg-white rounded-3xl p-6 shadow-[0_8px_30px_rgb(0,0,0,0.08)] border border-gray-100 hover:shadow-[0_8px_30px_rgb(34,197,94,0.15)] transition-all duration-300 flex flex-col group">
+                    <div class="h-56 w-full mb-6 flex items-center justify-center bg-gray-50 rounded-2xl p-4 overflow-hidden">
+                        <!-- Usando la imagen proporcionada -->
+                        <img src="MOCKUP DOYPACK LIV CHILE.jpg" alt="LIV Ligereza" class="h-full object-contain group-hover:scale-105 transition-transform duration-500 mix-blend-multiply" onerror="this.src='[Imagen de Producto LIV]'">
+                    </div>
+                    <div class="flex-col flex flex-grow">
+                        <h3 class="text-2xl font-black text-brand-dark mb-2">LIV</h3>
+                        <p class="text-brand-liv font-semibold text-sm mb-3 uppercase tracking-wider">Ligereza que Fluye</p>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Sinergia de fibras solubles e insolubles más probióticos. Prolonga la saciedad y mejora la flora intestinal.</p>
+                        <a href="#" class="w-full block text-center bg-brand-liv text-white font-bold py-3 px-4 rounded-xl hover:bg-green-600 transition-colors shadow-md shadow-green-200">
+                            Ver más
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Sobre Nosotros Breve -->
+    <section id="sobre-nosotros" class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-6">Tu Aliado en Salud y Bienestar</h2>
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        Como distribuidores autorizados de FWP en Chile, nos comprometemos a llevar hasta la puerta de tu casa suplementos de la más alta calidad (certificación HACCP), formulados por doctores para garantizar resultados reales.
+                    </p>
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Ingredientes Premium Libres de Azúcar</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Envíos a todo Chile</span>
+                        </li>
+                        <li class="flex items-center">
+                            <svg class="w-6 h-6 text-green-400 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span>Asesoría personalizada</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-3xl border border-gray-700 text-center">
+                    <div class="text-5xl mb-4">🏆</div>
+                    <h3 class="text-2xl font-bold mb-2">Garantía de Calidad</h3>
+                    <p class="text-gray-400 text-sm">Todos nuestros productos FWP están diseñados para maximizar la absorción y proporcionar los nutrientes exactos que tu cuerpo necesita, respaldados por ciencia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-brand-dark text-white pt-16 pb-8 border-t border-gray-800 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="text-2xl font-extrabold tracking-tighter mb-4">FWP<span class="text-blue-500">.</span></h3>
+                    <p class="text-gray-400 text-sm mb-6">Distribuidor Autorizado en Chile. Tu fuente confiable de suplementos nutricionales premium.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Enlaces Rápidos</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
+                        <li><a href="#productos" class="hover:text-white transition-colors">Nuestros Productos</a></li>
+                        <li><a href="#sobre-nosotros" class="hover:text-white transition-colors">Sobre Nosotros</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contacto Directo</h4>
+                    <p class="text-gray-400 text-sm mb-4">¿Tienes dudas sobre qué producto es para ti? Escríbenos directamente.</p>
+                    <a href="https://wa.me/56900000000" target="_blank" class="inline-flex items-center px-6 py-3 bg-green-500 hover:bg-green-600 text-white font-bold rounded-lg transition-colors">
+                        <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026 FWP Distribuidor. Todos los derechos reservados.</p>
+                <p class="mt-4 md:mt-0 text-center md:text-right max-w-2xl">
+                    * Aviso: Las mujeres embarazadas o lactantes y las personas con afecciones médicas conocidas deben consultar a su médico antes de agregar suplementos a su dieta. Este producto no es un medicamento.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para Menú Móvil -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Cerrar menú al hacer clic en un enlace
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
